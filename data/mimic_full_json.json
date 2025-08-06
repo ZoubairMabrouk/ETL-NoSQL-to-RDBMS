@@ -1,0 +1,125 @@
+{
+  "patients": {
+    "subject_id": 100001,
+    "gender": "F",
+    "dob": "1985-03-22T00:00:00Z",
+    "dod": "2019-07-15T14:30:00Z",
+    "dod_hosp": "2019-07-15T14:30:00Z",
+    "dod_ssn": "2019-07-15T00:00:00Z",
+    "expire_flag": 1,
+    "admissions": [
+      {
+        "hadm_id": 200001,
+        "admittime": "2182-05-10T11:45:00Z",
+        "dischtime": "2182-05-25T09:30:00Z",
+        "deathtime": null,
+        "admission_type": "URGENT",
+        "diagnoses_icd": [
+          {
+            "seq_num": 1,
+            "icd9_code": "4019",
+            "d_icd_diagnoses": {
+              "short_title": "HTN NOS",
+              "long_title": "Essential hypertension, unspecified"
+            }
+          }
+        ],
+        "procedures_icd": [
+          {
+            "seq_num": 1,
+            "icd9_code": "9604",
+            "d_icd_procedures": {
+              "short_title": "INS LIN PROST",
+              "long_title": "Insertion of prosthetic lens"
+            }
+          }
+        ],
+        "icustays": [
+          {
+            "icustay_id": 300001,
+            "dbsource": "metavision",
+            "first_careunit": "MICU",
+            "last_careunit": "MICU",
+            "intime": "2182-05-10T13:20:00Z",
+            "outtime": "2182-05-18T10:15:00Z",
+            "los": 7.89,
+            "chartevents": [
+              {
+                "itemid": 220045,
+                "charttime": "2182-05-10T14:30:00Z",
+                "value": "120/80",
+                "valuenum": null,
+                "valueuom": null,
+                "d_items": {
+                  "label": "Heart Rate",
+                  "abbreviation": "HR",
+                  "category": "Monitoring"
+                }
+              }
+            ],
+            "labevents": [
+              {
+                "itemid": 50862,
+                "charttime": "2182-05-11T08:00:00Z",
+                "value": "5.2",
+                "valuenum": 5.2,
+                "valueuom": "mEq/L",
+                "d_labitems": {
+                  "label": "Potassium",
+                  "fluid": "Blood",
+                  "category": "Chemistry"
+                }
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "prescriptions": [
+      {
+        "drug": "Vancomycin",
+        "dose_val_rx": "500",
+        "dose_unit_rx": "mg",
+        "route": "IV"
+      }
+    ]
+  },
+  "caregivers": [
+    {
+      "cgid": 5001,
+      "label": "Nurse",
+      "description": "Primary Care Nurse",
+      "chartevents": "#300001:220045"
+    }
+  ],
+  "d_icd_diagnoses": [
+    {
+      "icd9_code": "4019",
+      "short_title": "HTN NOS",
+      "long_title": "Essential hypertension, unspecified"
+    }
+  ],
+  "d_icd_procedures": [
+    {
+      "icd9_code": "9604",
+      "short_title": "INS LIN PROST",
+      "long_title": "Insertion of prosthetic lens"
+    }
+  ],
+  "d_items": [
+    {
+      "itemid": 220045,
+      "label": "Heart Rate",
+      "abbreviation": "HR",
+      "category": "Monitoring"
+    }
+  ],
+  "d_labitems": [
+    {
+      "itemid": 50862,
+      "label": "Potassium",
+      "fluid": "Blood",
+      "category": "Chemistry"
+    }
+  ]
+}
