@@ -1,6 +1,6 @@
 from ETL import *
 if __name__ == "__main__":
-    handler = EnhancedPostgreSQLHandler("localhost","mimic", "odoo", "odoo", port=5432)
+    handler = PostgreSQLHandler("localhost", "mimic", "odoo", "odoo", port=5432)
     try:
         with open("./data/mimic_full_json.json", "r", encoding="utf-8") as f:
             json_data = f.read()
@@ -10,7 +10,7 @@ if __name__ == "__main__":
 
 
     try:
-        handler.integrate_from_json(json_data, root_entity="patients")
+        handler.process_json_to_sql(json_data, root_table="patients")
     except Exception as e:
         print(f"[ERROR] Processing JSON to SQL: {e}")
         handler.conn.rollback()
